@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Arrivals - Discontinued</title>
+    
+    <!-- Optional: Uncomment the line below to automatically redirect users after 10 seconds -->
+    <!-- <meta http-equiv="refresh" content="10; url=https://trip-planner.citymetro.xyz"> -->
+
+    <style>
+        /* Core Page Layout */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Central Content Container */
+        .card {
+            background-color: #ffffff;
+            max-width: 550px;
+            width: 90%;
+            padding: 40px;
+            margin: 20px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            text-align: center;
+        }
+
+        /* Branding Logo Styling */
+        .logo-container {
+            margin-bottom: 24px;
+        }
+
+        .company-logo {
+            max-height: 60px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        /* Typography */
+        h1 {
+            font-size: 26px;
+            font-weight: 700;
+            color: #111827;
+            margin-bottom: 16px;
+        }
+
+        .announcement {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #4b5563;
+            margin-bottom: 12px;
+        }
+
+        .explanation {
+            font-size: 14px;
+            line-height: 1.5;
+            color: #6b7280;
+            margin-bottom: 32px;
+        }
+
+        /* Highlights & Call to Action Box */
+        .redirect-section {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            padding: 24px;
+            border-radius: 8px;
+            margin-bottom: 24px;
+        }
+
+        .redirect-section h2 {
+            font-size: 18px;
+            color: #0f172a;
+            margin-top: 0;
+            margin-bottom: 8px;
+        }
+
+        .redirect-section p {
+            font-size: 14px;
+            color: #475569;
+            margin-bottom: 20px;
+        }
+
+        /* Action Button */
+        .btn-redirect {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #2563eb;
+            color: #ffffff;
+            padding: 14px 28px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            transition: background-color 0.2s ease;
+            box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.2);
+        }
+
+        .btn-redirect:hover {
+            background-color: #1d4ed8;
+        }
+
+        .arrow-icon {
+            width: 18px;
+            height: 18px;
+            margin-left: 8px;
+        }
+
+        /* Copyright Info */
+        .footer {
+            font-size: 12px;
+            color: #9ca3af;
+            margin-top: 32px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <!-- City Metro Branding Logo Component -->
+        <div class="logo-container">
+            <img src="https://alerts.citymetro.xyz/logo.png" alt="City Metro Logo" class="company-logo">
+        </div>
+
+        <h1>Service Discontinued</h1>
+        
+        <p class="announcement">
+            Please be advised that the <strong>Live Arrivals</strong> website was permanently discontinued on <strong>July 1st, 2026</strong>.
+        </p>
+
+        <p class="explanation">
+            To provide a better, more unified transit experience, we have launched a brand-new application that combines live tracking, route mapping, and schedules into one tool.
+        </p>
+
+        <!-- Redirect Box -->
+        <div class="redirect-section">
+            <h2>Introducing the New Application</h2>
+            <p>Plan your journey and view real-time arrivals using our new tool:</p>
+            <a href="https://trip-planner.citymetro.xyz" class="btn-redirect">
+                Go to Trip Planner
+                <svg class="arrow-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://w3.org">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                </svg>
+            </a>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2026 City Metro Transit. All rights reserved.</p>
+        </div>
+    </div>
+</body>
+</html>
